@@ -1,0 +1,19 @@
+{
+  "name": "policybridge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.jsx --bundle --minify --outfile=dist/app.js && cp index.html dist/",
+    "start": "npm run build && node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "papaparse": "5.5.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "prettier": "3.6.2"
+  }
+}
